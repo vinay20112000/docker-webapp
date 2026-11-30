@@ -1,0 +1,13 @@
+---
+version: "3"
+services:
+  database:
+    container_name: devopsdb
+    image: vinay20112000/project2:db
+    ports:
+      - "3306:3306"
+  application:
+    container_name: appcontainer
+    image: vinay20112000/project2:app
+    ports:
+      - "1234:8080"
